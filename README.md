@@ -12,6 +12,22 @@ MoonHalo is an independent desktop app written in C++20 with Qt 6 Widgets and KD
 
 Tested on Fedora 45 with Plasma 6 on Wayland and ddcutil 3.0.2. The app matches the exact EDID model **BenQ RD280U** from manufacturer **BNQ**. RD280UA and RD280UG are excluded.
 
+### Install the RPM
+
+**[Download MoonHalo v1.2.0 for Fedora 45 (x86_64)](https://github.com/DIYLAB-DE/MoonHalo/releases/download/v1.2.0/moonhalo-1.2.0-1.fc45.x86_64.rpm)**
+
+The RPM is unsigned. You can check its SHA-256 checksum against the one in the [release notes](https://github.com/DIYLAB-DE/MoonHalo/releases/tag/v1.2.0).
+
+Run this command in the folder where you saved the RPM.
+
+```bash
+sudo dnf install ./moonhalo-1.2.0-1.fc45.x86_64.rpm
+```
+
+DNF installs any missing dependencies, including `ddcutil`. Launch **MoonHalo** from the Plasma application menu, then click the ring icon in the system tray.
+
+### Build from source instead
+
 Install the build dependencies with your package manager.
 
 ```bash
@@ -48,7 +64,17 @@ MoonHalo checks the monitor before writing and reads both levels before changing
 
 ## Uninstall
 
-Choose **Quit** from the tray menu, remove any custom shortcuts and delete the installed files.
+Choose **Quit** from the tray menu and remove any custom shortcuts.
+
+### Remove the RPM
+
+```bash
+sudo dnf remove moonhalo
+```
+
+### Remove a build from source
+
+Remove the files installed in your account.
 
 ```bash
 rm -f -- "$HOME/.local/bin/moonhalo" \
