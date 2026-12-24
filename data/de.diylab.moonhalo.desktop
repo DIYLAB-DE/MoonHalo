@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+[Desktop Entry]
+Type=Application
+Name=MoonHalo
+GenericName=Rear light controller
+GenericName[de]=Steuerung der Ringleuchte
+Comment=Control the rear MoonHalo light on a BenQ RD280U
+Comment[de]=Rückseitige MoonHalo-Leuchte am BenQ RD280U steuern
+Exec=moonhalo
+Icon=de.diylab.moonhalo
+Categories=Utility;Qt;KDE;
+Keywords=BenQ;RD280U;Light;Ring;Bias lighting;
+Keywords[de]=BenQ;RD280U;Licht;Ringleuchte;
+Terminal=false
+StartupNotify=false
